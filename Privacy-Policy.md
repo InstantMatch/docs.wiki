@@ -30,7 +30,7 @@ InstaMatch is committed to securing your data and keeping it confidential. Insta
 power to prevent data theft, unauthorized access, and disclosure by implementing the latest
 technologies and software, which help us safeguard all the information we collect online.  
 
-#### Our Cookie Policy. 
+### Our Cookie Policy. 
 
 Once you agree to allow our website to use cookies, you also agree to use the data it collects
 regarding your online behavior (analyze web traffic, web pages you spend the most time on,
@@ -45,14 +45,14 @@ If you want to disable cookies, you can do it by accessing the settings of your 
 You can visit www.internetcookies.com, which contains comprehensive information on how to
 do this on a wide variety of browsers and devices.  
 
-#### Links to Other Websites. 
+### Links to Other Websites. 
 
 Our website contains links that lead to other websites. If you click on these links [name] is not
 held responsible for your data and privacy protection. Visiting those websites is not governed by
 this privacy policy agreement. Make sure to read the privacy policy documentation of the
 website you go to from our website.  
 
-#### Restricting the Collection of your Personal Data. 
+### Restricting the Collection of your Personal Data. 
 
 At some point, you might wish to restrict the use and collection of your personal data. You can
 achieve this by doing the following:  
